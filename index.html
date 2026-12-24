@@ -33,9 +33,12 @@
 <header>
   <a class="brand" href="#top" aria-label="Craftech360, The Orbit. Back to top"><img src="./craftech360-logo.png" alt="" width="222" height="80"><img src="./craftech360-logo-light.png" alt="" width="222" height="80"></a>
   <nav aria-label="Main">
-    <a href="#how">How it works</a>
-    <a href="#brand">Your brand on it</a>
-    <a href="#where">Where it fits</a>
+    <button id="menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+    <div id="links">
+      <a href="#how">How it works</a>
+      <a href="#brand">Your brand on it</a>
+      <a href="#where">Where it fits</a>
+    </div>
     <a class="btn small" href="#enquire">Enquire</a>
   </nav>
 </header>
@@ -75,6 +78,7 @@
       <h2 id="turn-h" class="sr">Mirror when the lights are up, screen when they go down</h2>
       <div class="caps">
         <p>With the lights up, visitors see themselves in the faces, with the hall and your stand around them.</p>
+        <p class="plate">Your visitors, reflected in the centre drum.</p>
         <p>With the lights down, the LED takes over. Your colour, your name and your film light the room.</p>
       </div>
       <p class="words" aria-hidden="true"><span>MIRROR</span><span>SCREEN</span></p>
@@ -86,18 +90,23 @@
       <form class="panel" id="try" autocomplete="off">
         <h2><label for="word">Put your brand on&nbsp;it</label></h2>
         <input id="word" name="word" type="text" maxlength="18" placeholder="Your brand" spellcheck="false" enterkeyhint="done">
+        <div class="logo"><label class="pick">Add your logo<input id="logo" type="file" accept="image/png,image/jpeg,image/svg+xml,image/webp" aria-describedby="logo-note"></label><button id="logo-off" type="button" hidden>Remove logo</button><p id="logo-note" class="quiet" role="status">PNG, JPG or SVG. It stays in your browser.</p></div>
         <fieldset><legend>LED colour</legend><div class="sw" id="sw"></div></fieldset>
+        <fieldset class="faces"><legend>Switch a mirror to a screen</legend><div id="faces"><label><input type="checkbox" value="outer"><span>Outer ring</span></label><label><input type="checkbox" value="middle"><span>Middle ring</span></label><label><input type="checkbox" value="drum"><span>Drum</span></label></div></fieldset>
         <button class="btn" type="submit">Enquire with this look</button>
-        <p class="note">This is a concept preview. On the real installation, each section can be mirror or screen, and the content is made for your event.</p>
+        <p class="note">This is a concept preview. The final content is made for your event.</p>
       </form>
       <p class="band" id="band" aria-hidden="true">YOUR BRAND</p>
-      <div class="grab" id="grab" aria-hidden="true"><span>Drag to spin the rings</span></div>
+      <div class="grab" id="grab" aria-hidden="true"><span><b>Drag</b><b>Swipe</b> to spin the rings</span></div>
     </div>
   </section>
 
   <section class="where" id="where" data-s="where">
     <div class="pin">
-      <h2>Where it fits</h2>
+      <div>
+        <h2>Where it fits</h2>
+        <p class="cue">Choose an event to see the lighting change.</p>
+      </div>
       <ul class="uses" id="uses">
         <li><button type="button">Exhibitions</button><p>In a hall full of stalls, movement gives visitors a reason to walk to yours.</p></li>
         <li><button type="button">Launches</button><p>Hold the room on one word. Then reveal the product on every ring at once.</p></li>
@@ -120,8 +129,15 @@
         <div class="f"><label for="brandname">Brand or company</label><input id="brandname" name="brand" autocomplete="organization"></div>
         <div class="f"><label for="type">Event type</label><select id="type" name="type"><option>Exhibition or trade show</option><option>Product launch</option><option>Brand activation</option><option>Conference or award night</option><option>Something else</option></select></div>
         <div class="f wide"><label for="msg">Event date, city and what you want to achieve</label><textarea id="msg" name="msg" rows="2"></textarea></div>
-        <div class="wide end"><button class="btn dark" type="submit">Prepare enquiry email</button><p id="done" role="status"></p></div>
+        <div class="wide end"><button class="btn dark" type="submit">Review enquiry</button></div>
       </form>
+      <div id="ready" hidden>
+        <h3 id="ready-h" tabindex="-1">Your enquiry is ready to send</h3>
+        <p>Send it from your own email, to <strong id="ready-to"></strong>.</p>
+        <pre id="ready-text" tabindex="0" aria-label="Your enquiry"></pre>
+        <div class="end"><a class="btn dark" id="ready-mail">Open in my email app</a><button class="btn line" id="ready-copy" type="button">Copy enquiry</button><button class="plain" id="ready-edit" type="button">Edit details</button></div>
+        <p id="done" role="status"></p>
+      </div>
       <footer>
         <p id="contact"></p>
         <p>Concept landing page for The Orbit by Craftech360. The 3D model is a visual study, not a technical drawing.</p>
