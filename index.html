@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Orbit by Craftech360: kinetic LED installation for events</title>
+<meta name="description" content="The Orbit is a kinetic LED installation with mirror-faced rings that turn inside one another. See your brand on it and enquire for your next event.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#d5d8d9">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='%23f2600c'%3E%3Ccircle cx='16' cy='16' r='13' stroke-width='4'/%3E%3Cellipse cx='16' cy='16' rx='4' ry='7.5' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preload" href="./inter-tight.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./orbit.glb" as="fetch" crossorigin>
+<link rel="stylesheet" href="./app.css">
+</head>
+<body class="loading">
+<a class="skip" href="#enquire">Skip to enquiry</a>
+
+<div id="loader" role="status" aria-label="Loading">
+  <svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="92" pathLength="1"/><circle cx="100" cy="100" r="66" pathLength="1"/><circle cx="100" cy="100" r="38" pathLength="1"/></svg>
+</div>
+
+<canvas id="stage" aria-hidden="true"></canvas>
+
+<header>
+  <a class="brand" href="#top" aria-label="Craftech360, The Orbit. Back to top"><img src="./craftech360-logo.png" alt="" width="222" height="80"><img src="./craftech360-logo-light.png" alt="" width="222" height="80"></a>
+  <nav aria-label="Main">
+    <a href="#how">How it works</a>
+    <a href="#brand">Your brand on it</a>
+    <a href="#where">Where it fits</a>
+    <a class="btn small" href="#enquire">Enquire</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero" data-s="hero">
+    <h1>The Orbit</h1>
+    <div class="hero-copy">
+      <p class="lead"><span>Half mirror.</span> <span>Half screen.</span> <span>Never still.</span></p>
+      <p class="sub">A kinetic LED installation that turns your brand’s story in the middle of the room.</p>
+      <div class="acts"><a class="btn" href="#brand">See your brand on it</a><a class="link" href="#enquire">Enquire for an event</a></div>
+    </div>
+  </section>
+
+  <section class="overview" data-s="overview">
+    <div class="copy">
+      <h2>It keeps turning, so your message keeps coming round.</h2>
+      <p>The Orbit is built like a gyroscope: three nested forms, each turning inside the next, on a lit circular stage. LED wraps the edges. Polished mirror covers the faces.</p>
+      <p>From one side people see your campaign. A moment later they see themselves, and the room, moving with it.</p>
+    </div>
+  </section>
+
+  <section class="how" id="how" data-s="how">
+    <div class="pin">
+      <h2>Three forms, one&nbsp;centre</h2>
+      <ol class="parts">
+        <li data-part="drum"><h3>Centre drum</h3><p>Turns on an upright axis, with LED all the way round its edge.</p></li>
+        <li data-part="middle"><h3>Middle ring</h3><p>Tips over and under on a level axis, carrying LED inside and out.</p></li>
+        <li data-part="outer"><h3>Outer ring</h3><p>Stands still and frames the movement. Its LED runs inside and out.</p></li>
+        <li data-part="stage"><h3>Stage</h3><p>A lit round base and angled podium lift the rings into view.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="turn" data-s="turn" aria-labelledby="turn-h">
+    <div class="pin">
+      <h2 id="turn-h" class="sr">Mirror when the lights are up, screen when they go down</h2>
+      <div class="caps">
+        <p>With the lights up, the faces pick up everything around them: the hall, the crowd, the person filming.</p>
+        <p>With the lights down, the LED takes over. Your colour, your name and your film are the brightest things in the room.</p>
+      </div>
+      <p class="words" aria-hidden="true"><span>MIRROR</span><span>SCREEN</span></p>
+    </div>
+  </section>
+
+  <section class="brandit" id="brand" data-s="brand">
+    <div class="pin">
+      <form class="panel" id="try" autocomplete="off">
+        <h2><label for="word">Put your brand on&nbsp;it</label></h2>
+        <input id="word" name="word" type="text" maxlength="18" placeholder="Your brand" spellcheck="false" enterkeyhint="done">
+        <fieldset><legend>LED colour</legend><div class="sw" id="sw"></div></fieldset>
+        <button class="btn" type="submit">Enquire with this look</button>
+        <p class="note">A concept preview. Final content is designed for your event.</p>
+      </form>
+      <div class="grab" id="grab" aria-hidden="true"><span>Drag to spin the rings</span></div>
+    </div>
+  </section>
+
+  <section class="where" id="where" data-s="where">
+    <div class="pin">
+      <h2>Where it fits</h2>
+      <ul class="uses" id="uses">
+        <li><button type="button">Exhibitions</button><p>A landmark people can see across the hall, and a reason to slow down at your stall.</p></li>
+        <li><button type="button">Launches</button><p>Hold the room on one word, then give the reveal to every ring.</p></li>
+        <li><button type="button">Activations</button><p>A centrepiece people stop to film, with your colours in every clip.</p></li>
+        <li><button type="button">Award nights</button><p>Welcomes, sponsors and winners, moving from doors to close.</p></li>
+      </ul>
+      <p class="proof">Shown on the Mastercard stall at Global Fintech Fest 2026, in collaboration with CAB Experiences. <a href="https://www.instagram.com/reel/DdQqgkFTtNe/" target="_blank" rel="noopener">Watch the reel</a></p>
+    </div>
+  </section>
+
+  <section class="enquire" id="enquire" data-s="enquire">
+    <div class="wrap">
+      <h2>Bring The Orbit to your&nbsp;event</h2>
+      <form id="form" novalidate>
+        <div class="f"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required><p class="err" id="name-e"></p></div>
+        <div class="f"><label for="email">Work email</label><input id="email" name="email" type="email" autocomplete="email" required><p class="err" id="email-e"></p></div>
+        <div class="f"><label for="brandname">Brand</label><input id="brandname" name="brand" autocomplete="organization"></div>
+        <div class="f"><label for="type">Event type</label><select id="type" name="type"><option>Exhibition or trade show</option><option>Product launch</option><option>Brand activation</option><option>Conference or award night</option><option>Something else</option></select></div>
+        <div class="f wide"><label for="msg">When, where and what you have in mind</label><textarea id="msg" name="msg" rows="2"></textarea></div>
+        <div class="wide end"><button class="btn dark" type="submit">Prepare enquiry email</button><p id="done" role="status"></p></div>
+      </form>
+      <footer>
+        <p id="contact"></p>
+        <p>Concept landing page for The Orbit by Craftech360. The 3D model is a visual study, not a technical drawing.</p>
+      </footer>
+    </div>
+  </section>
+</main>
+
+<button id="pause" type="button" aria-pressed="false">Pause motion</button>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
